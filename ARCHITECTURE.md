@@ -43,3 +43,9 @@ Level text lives in the language packs. Code inside levels (starter pages, class
 ## Tests
 
 `test/errors.test.ts` covers every engine finding, the cascade, friendly messages and progress import. `test/levels.test.ts` proves every level's break step really breaks, every reference fix passes and a wrong one doesn't, in every language. `test/headers.test.ts` guards the CSPs.
+
+## Pre-release security review
+
+Backfilled on 2026-12-21 with DeepSeek (a different AI from the one that built it), against 12 points: secrets, headers/CSP, CORS, rate limits, upload limits, deps, debug off, private files, sandbox escape/input validation, XSS, storage/privacy, CI security.
+
+Result: no FAIL (10 PASS, 2 NA). CI actions pinned to commit SHAs, audit at moderate.
