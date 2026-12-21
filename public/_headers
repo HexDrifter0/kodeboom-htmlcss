@@ -15,6 +15,13 @@
   X-Frame-Options: SAMEORIGIN
   Cache-Control: no-cache
 
+/preview
+  ! Content-Security-Policy
+  ! X-Frame-Options
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'self'
+  X-Frame-Options: SAMEORIGIN
+  Cache-Control: no-cache
+
 /preview.js
   ! Cross-Origin-Resource-Policy
   Cross-Origin-Resource-Policy: cross-origin
